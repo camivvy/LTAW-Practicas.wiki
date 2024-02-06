@@ -1,8 +1,19 @@
-![Banner de la wiki](P0/banner.jpg)
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)  
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal  
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales  
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...  
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas  
-* Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal  
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P0/nuevayork.jpg)
+# Documentación de Prácticas  
+¡¡ Bienvenidos a las prácticas de *LTAW* de **Camila Viloria** !!
+### Indice 
+### CV
+* Camila Viloria 
+* 21 años
+* Actualmente estudiando *Ingenieria en Sistemas Audiovisuales* en la **URJC**
+* Nivel de Inglés: Alto 
+* [LinkedIn](https://www.linkedin.com/authwall?trk=bf&trkInfo=AQFRS5qBCQMyoQAAAY1-_kbQmAg0UAEHOEXVjDZHp7gJxu6uwgAU3qXJEWgpDHuD4OSuZ21eIWv3aF4i5xlN-e8XdRm2F9Jp5uE96UANvHKxhIbseVlGmDvF-kOqqug2_TzSH20=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fcamila-viloria-yzquier-8363bb216%3Futm_source%3Dshare%26utm_campaign%3Dshare_via%26utm_content%3Dprofile%26utm_medium%3Dios_app)
+* Intereses: música, filosofía, literatura, cine, viajes... 
+### Descripción técnica de mi equipo principal
+|Equipo|CPU|RAM|Sistema Operativo|
+|-|-|-|-|
+|Dell Desktop-DOT6MUC|Intel i7-8650U|16GB|Windows 11 Pro 64bits|
+### Enlaces 
+[Universidad Rey Juan Carlos](https://www.urjc.es/)  
+[Mi Perfil de Github](https://github.com/camivvy)
+### Licencia
