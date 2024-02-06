@@ -2,6 +2,10 @@
 # Documentación de Prácticas  
 ¡¡ Bienvenidos a las prácticas de *LTAW* de **Camila Viloria** !!
 ### Indice 
+[CV](https://github.com/camivvy/LTAW-Practicas/wiki#cv)  
+[Descripcion técnica de mi equipo principal](https://github.com/camivvy/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica-de-mi-equipo-principal)  
+[Enlaces](https://github.com/camivvy/LTAW-Practicas/wiki#enlaces)  
+[Licencia](https://github.com/camivvy/LTAW-Practicas/wiki#licencia)  
 ### CV
 * Camila Viloria 
 * 21 años
