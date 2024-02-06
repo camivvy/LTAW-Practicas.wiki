@@ -1,4 +1,4 @@
-Enlace a la pagina principal  
+[Página Principal](https://github.com/camivvy/LTAW-Practicas/wiki) 
 ## Documentación   
 
 * Practica 1
