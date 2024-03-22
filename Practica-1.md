@@ -17,7 +17,7 @@ Hice una tienda de vinilos, donde se ofrecen tres discos que salieron antes del 
 
 
 ## Funcionamiento
-![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fotoservidoractivo.jpeg)
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fotoservidor.jpeg)
 ## Autor
 Camila Viloria Yzquier
 ## Licencia
