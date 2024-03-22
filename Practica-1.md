@@ -1,10 +1,10 @@
 ![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fototienda.jpeg)
 # Índice
 * [Servidor Web](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#servidor-web)
-* Front-end
-* Funcionamiento 
-* Autor
-* Licencia
+* [Front-end](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#front-end)
+* [Funcionamiento](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#funcionamiento)
+* [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#autor)
+* [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#licencia)
 
 ## Servidor Web 
 He implementado un servidor que trabaja con **nodejs**. Se utilizan los módulos: **http** y **fs**. 
