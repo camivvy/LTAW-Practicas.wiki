@@ -1,3 +1,4 @@
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fototienda.jpeg)
 # Índice
 * Servidor Web
 * Front-end
