@@ -1,6 +1,6 @@
 ![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fototienda.jpeg)
 # Índice
-* Servidor Web
+*[Servidor Web](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#servidor-web)
 * Front-end
 * Funcionamiento 
 * Autor
