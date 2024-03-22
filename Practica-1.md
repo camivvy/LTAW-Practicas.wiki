@@ -8,7 +8,7 @@
 ## Servidor Web 
 ## Front-end
 ## Funcionamiento
-
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fotoservidoractivo.jpeg)
 ## Autor
 Camila Viloria Yzquier
 ## Licencia
