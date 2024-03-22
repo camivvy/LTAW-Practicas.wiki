@@ -13,3 +13,4 @@
 ## Autor
 Camila Viloria Yzquier
 ## Licencia
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
