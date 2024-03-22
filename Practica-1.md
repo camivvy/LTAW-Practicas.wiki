@@ -17,7 +17,20 @@ Hice una tienda de vinilos, donde se ofrecen tres discos que salieron antes del 
 
 
 ## Funcionamiento
+Para poder acceder a la tienda, debe tener **Visual Studio Code** y **Nodejs**, para poder iniciar el servidor.
+* Teniendo instalado lo anterior, descargamos la carpeta P1 de mi repositorio para tener todos los archivos necesarios para la tienda.
+* En el terminal integrado del Visual Studio Code ejecutamos lo siguiente:
+`node tienda.js`
+
+Con esto nos deberia aparecer el siguiente mensaje en la consola: 
+
 ![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fotoservidor.jpeg)
+* Como nos indica el mensaje, vamos a tener que acceder mediante el puerto 9090 ya que es donde esta escuchando nuestro servidor.
+En un navegador, como por ejemplo Mozilla Firefox escribimos la siguiente url: 
+`localhost:9090`
+
+* Con esto ya se nos carga la página principal de la tienda!!!
+
 ## Autor
 Camila Viloria Yzquier
 ## Licencia
