@@ -1,10 +1,11 @@
 ![](https://github.com/camivvy/LTAW-Practicas/blob/main/P2/tiendaconiniciosesion.jpeg)
 # Índice
 * [Base de datos en fichero JSON](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-2#base-de-datos-en-fichero-json)
-* [Front-end](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#front-end)
-* [Funcionamiento](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#funcionamiento)
-* [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#autor)
-* [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-1#licencia)
+* [Front-end](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-2#front-end)
+* [Usuarios](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-2#usuarios)
+* [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-2#autor)
+* [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-2#licencia)
+
 
 ## Base de datos en fichero JSON
 En el fichero **tienda.json** podemos encontrar:
@@ -14,24 +15,18 @@ En el fichero **tienda.json** podemos encontrar:
 
 
 ## Front-end
-Hice una tienda de vinilos, donde se ofrecen tres discos que salieron antes del 2010. Desde la página principal, pulsando en el botón de comprar, se puede acceder a una página más detallada de cada uno donde se encuentran las especificaciones de cada disco.
+Partiendo de lo realizado en la practica 1 (una tienda con 3 productos, cada uno con su propia página), he añadido en la página principal un botón que nos lleva a una página para iniciar sesión, y arriba a la izquierda un apartado donde indica si hay una sesion iniciada, y de ser así indica el nombre del usuario con el que se inició la sesión.
 
 
 
-## Funcionamiento
-Para poder acceder a la tienda, debe tener **Visual Studio Code** y **Nodejs**, para poder iniciar el servidor.
-* Teniendo instalado lo anterior, descargamos la carpeta P1 de mi repositorio para tener todos los archivos necesarios para la tienda.
-* En el terminal integrado del Visual Studio Code ejecutamos lo siguiente:
-`node tienda.js`
+## Usuarios
+Hay dos usuarios previamente registrados:
+* Camila ( con username= cami , password = cami123 y correo = camila@gmail.com)
+* Root ( con username = root , password = 1234 y correo = root@gmail.com )
 
-Con esto nos deberia aparecer el siguiente mensaje en la consola: 
-
-![](https://github.com/camivvy/LTAW-Practicas/blob/main/P1/fotoservidor.jpeg)
-* Como nos indica el mensaje, vamos a tener que acceder mediante el puerto 9090 ya que es donde esta escuchando nuestro servidor.
-En un navegador, como por ejemplo Mozilla Firefox escribimos la siguiente url: 
-`localhost:9090`
-
-* Con esto ya se nos carga la página principal de la tienda!!!
+## Login 
+La primera vez que te conectas a la tienda verás " Usuario : Sesion no iniciada", al darle al boton verde de "Iniciar Sesion" te llevará a una página donde te pedira introducir tus datos (username y también está implementada la mejora de password). Si se inicia sesion con los usuarios previamente registrados, al darle a "Entrar" te llevará de vuelta a la página principal pero ahora con " Usuario : username ", y ya no estará el botón verde de iniciar sesion. En caso de introducir datos incorrectos o un usuario no registrado, te llevará a una página que lo indica .
+ 
 
 ## Autor
 Camila Viloria Yzquier
