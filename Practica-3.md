@@ -1,2 +1,16 @@
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P3/chatconiniciosesion.jpeg)
+# Práctica 3
+En esta práctica vamos a crear una aplicación web de chat, donde se pueden comunicar varios usuarios a través del navegador. 
+La aplicación consiste en un servidor hecho en node.js, que encontramos en el fichero **servidor.js**.
 
-Aqui va a ir mi practica :)
+Cada vez que se conecte un nuevo usuario (escribiendo `localhost:9090` en el navegador) le pedirá un nombre de usuario para utilizar en el chat. Esto es una mejora ya que permite a los clientes tener nicknames. Al iniciar sesión se le muestra a ese usuario el siguiente mensaje de bienvenida: _¡Bienvenido al chat, escribe para comenzar!_. 
+
+Para el intercambio de datos entre los clientes y el servidor se utiliza la biblioteca socket.io y el paquete express de Node.
+
+El chat incluye cuatro comandos "extra":
+* "/help" para mostrar una lista de todos los comandos que incluye
+* "/list" para mostrar el numero de usuarios que estan conectados
+* "/hello" que vuelve a darle la bienvenida al cliente
+* "/date" nos dice que fecha es
+
+Cuando el servidor detecta "/" espera a que se envie correctamente un comando, es decir no envia nada a los otros clientes del chat.
