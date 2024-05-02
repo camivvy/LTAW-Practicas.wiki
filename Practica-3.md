@@ -15,6 +15,16 @@ El chat incluye cuatro comandos "extra":
 
 Cuando el servidor detecta "/" espera a que se envie correctamente un comando, es decir no envia nada a los otros clientes del chat.
 
+# Ejemplo de Funcionamiento
+A continuación hay un ejemplo del funcionamiento del chat con los usuarios "Miranda123" y "Juanito27":
+* Si eres Miranda se ve lo siguiente:
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P3/mirandanavegador.jpeg)
+* Si eres Juanito se ve lo siguiente:
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P3/juanitonavegador.jpeg)
+* Desde el terminal se ve lo siguiente:
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P3/terminal.jpeg)
+
+
 ## Autor
 Camila Viloria Yzquier
 ## Licencia
