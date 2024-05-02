@@ -14,3 +14,8 @@ El chat incluye cuatro comandos "extra":
 * "/date" nos dice que fecha es
 
 Cuando el servidor detecta "/" espera a que se envie correctamente un comando, es decir no envia nada a los otros clientes del chat.
+
+## Autor
+Camila Viloria Yzquier
+## Licencia
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
