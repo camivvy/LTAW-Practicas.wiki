@@ -1,10 +1,18 @@
+![](https://github.com/camivvy/LTAW-Practicas/blob/main/P4/practica4.jpeg)
 # Practica 4
+
 Vamos a convertir el servidor del chat de la practica anterior en una aplicación **Electron** !! 
 En una interfaz gráfica se muestra información sobre las versiones, la URL para acceder al chat, y los usuarios conectados en ese momento.
 
 # Funcionamiento
-Debemos instalar con los siguientes comandos:
- 
+Debemos ejecutar con los siguientes comandos:
+ * npm i websocket
+ * npm i express
+ * npm i socket.io
+ * npm i colors
+ *  npm i electron
+ * npm i ip
+ * npm i process
 
 
 Una vez tengamos eso, ejecutamos en el terminal `npm start` y en el navegador nos conectamos al chat ya sea con la ruta proporcionada en la interfaz gráfica, o lo que viene a ser lo mismo `localhost:9090`
