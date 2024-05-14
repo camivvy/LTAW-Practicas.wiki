@@ -10,13 +10,14 @@ En una interfaz gráfica se muestra información sobre las versiones, la URL par
 
 # Funcionamiento
 Tras haber descargado mi carpeta de la P4 debemos ejecutar los siguientes comandos para descargar paquetes:
- * npm i websocket
- * npm i express
- * npm i socket.io
+  * npm i socket.io
+  * npm i http
+  * npm i express
+  * npm i ip
+*  npm i electron
  * npm i colors
- *  npm i electron
- * npm i ip
  * npm i process
+  * npm i io
 
 
 Una vez tengamos esto, ejecutamos en el terminal `npm start` y en el navegador nos conectamos al chat ya sea con la ruta proporcionada en la interfaz gráfica, o lo que viene a ser lo mismo `localhost:9090`. Ya puedes comenzar a chatear!
