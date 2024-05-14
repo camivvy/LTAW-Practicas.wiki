@@ -2,8 +2,8 @@
 # Índice
 * [Practica 4](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-4#practica-4)
 * [Funcionamiento](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-4#funcionamiento)
-* [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-3#autor)
-* [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-3#licencia)
+* [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-4#autor)
+* [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-4#licencia)
 # Practica 4
 Vamos a convertir el servidor del chat de la practica anterior en una aplicación **Electron** !! 
 En una interfaz gráfica se muestra información sobre las versiones, la URL para acceder al chat, y los usuarios conectados en ese momento.
