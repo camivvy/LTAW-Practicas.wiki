@@ -4,7 +4,7 @@
 * [Ejemplo de Funcionamiento](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-3#ejemplo-de-funcionamiento)
 * [Autor](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-3#autor)
 * [Licencia](https://github.com/camivvy/LTAW-Practicas/wiki/Practica-3#licencia)
-# Práctica 3
+# Practica 3
 En esta práctica vamos a crear una aplicación web de chat, donde se pueden comunicar varios usuarios a través del navegador. 
 La aplicación consiste en un servidor hecho en node.js, que encontramos en el fichero **servidor.js**.
 
